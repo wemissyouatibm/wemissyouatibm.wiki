@@ -4,7 +4,7 @@
 
 ### * Sherry Shan's Message
 
-### * Sun Jing's Message
+### * [Person A's message](https://github.com/wemissyouatibm/wemissyouatibm/wiki/Person-A's-Message)
 
 ### * ...
 
